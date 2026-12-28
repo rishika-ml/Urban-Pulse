@@ -1,0 +1,11 @@
+python-dotenv
+langchain
+langchain-groq
+langchain-core
+langchain-community
+langchain-tavily
+tavily-python
+groq
+rich
+requests
+streamlit

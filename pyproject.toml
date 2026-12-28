@@ -1,0 +1,29 @@
+[project]
+name = "runnable"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rishika", email = "rishika022008.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "groq>=1.7.0",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.6",
+    "langchain-groq>=1.2.1",
+    "langchain-tavily>=0.2.18",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+    "streamlit>=1.69.0",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+runnable = "runnable:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
