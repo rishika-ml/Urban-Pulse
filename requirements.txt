@@ -6,6 +6,5 @@ langchain-community
 langchain-tavily
 tavily-python
 groq
-rich
 requests
 streamlit

@@ -22,7 +22,6 @@ from langchain.chat_models import init_chat_model
 from langchain.tools import tool
 from langchain.agents import create_agent
 from tavily import TavilyClient
-from rich import print
 
 
 # ==========================================
@@ -50,8 +49,6 @@ def get_weather(location: str) -> str:
         response.raise_for_status()
 
         data = response.json()
-
-        print("DEBUG:", data)
 
         if str(data.get("cod")) != "200":
             return f"Error: Unable to fetch weather for {location}."
@@ -170,8 +167,8 @@ def get_agent():
 
 if __name__ == "__main__":
 
-    print("\n[bold green]City Intelligence Agent[/bold green]")
-    print("[yellow]Type 'exit' to quit.[/yellow]\n")
+    print("\nCity Intelligence Agent")
+    print("Type 'exit' to quit.\n")
 
     messages = []
 
@@ -198,10 +195,10 @@ if __name__ == "__main__":
             messages = result["messages"]
 
             # Display final response
-            print("\n[bold green]Assistant:[/bold green]")
+            print("\nAssistant:")
             print(result["messages"][-1].content)
             print()
 
         except Exception as e:
 
-            print(f"[bold red]Error: {e}[/bold red]")
+            print(f"Error: {e}")
