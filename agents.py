@@ -18,9 +18,9 @@ try:
 except Exception:
     pass
 
-from langchain.chat_models import init_chat_model
 from langchain.tools import tool
 from langchain.agents import create_agent
+from langchain_groq import ChatGroq
 from tavily import TavilyClient
 
 
@@ -143,7 +143,10 @@ def get_agent():
         raise ValueError("TAVILY_API_KEY is missing.")
 
     if _agent is None:
-        llm = init_chat_model("groq:openai/gpt-oss-120b")
+        llm = ChatGroq(
+            model="openai/gpt-oss-120b",
+            api_key=os.getenv("GROQ_API_KEY"),
+        )
         _agent = create_agent(
             model=llm,
             tools=[get_weather, get_news],

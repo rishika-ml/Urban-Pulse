@@ -1,6 +1,6 @@
 python-dotenv
 langchain
-langchain-groq
+langchain-groq==1.2.1
 langchain-core
 langchain-community
 langchain-tavily
