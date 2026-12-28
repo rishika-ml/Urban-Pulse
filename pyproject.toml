@@ -16,7 +16,6 @@ dependencies = [
     "langchain-tavily>=0.2.18",
     "python-dotenv>=1.2.5",
     "requests>=2.34.2",
-    "rich>=15.0.0",
     "streamlit>=1.69.0",
     "tavily-python>=0.8.5",
 ]
